@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emin Berke Ay</title>
+<meta name="description" content="Emin Berke Ay is a software engineer in Ankara. He works on treasury and trading systems at Yapı Kredi Teknoloji, and builds mobile apps on the side.">
+<meta property="og:title" content="Emin Berke Ay">
+<meta property="og:description" content="Software engineer in Ankara. Treasury and trading systems at Yapı Kredi Teknoloji.">
+<meta property="og:type" content="profile">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="page">
+
+  <header class="masthead">
+    <h1>Emin&nbsp;Berke&nbsp;Ay</h1>
+    <p class="tagline">
+      I build the systems behind a bank's treasury desk, and rather smaller things
+      for myself on the side.
+    </p>
+  </header>
+
+  <div class="columns">
+
+    <aside class="sidebar">
+      <div class="meta">
+        <p class="label">Now</p>
+        <p>Expert Software Engineer<br>at Yapı Kredi Teknoloji</p>
+      </div>
+      <div class="meta">
+        <p class="label">Based in</p>
+        <p>Ankara, Türkiye</p>
+      </div>
+      <div class="meta">
+        <p class="label">Looking for</p>
+        <p>Senior or lead<br>engineering roles</p>
+      </div>
+      <div class="meta">
+        <p class="label">Contact</p>
+        <ul class="links">
+          <li><a href="mailto:ay.eminberke@gmail.com">Email</a></li>
+          <li><a href="https://github.com/eminberkeay">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/emin-berke-ay">LinkedIn</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main>
+
+      <section class="intro">
+        <p>
+          At Yapı Kredi Teknoloji I work on the systems behind the treasury desk: the spot,
+          forward, swap and option trades that customers make through the mobile app, the
+          website and the branches. When the market has an interesting day, these are the
+          services that are not allowed to fall over.
+        </p>
+        <p>
+          Much of that work is unglamorous, and I have come to like it that way. A good part of
+          my week goes to reading code written years ago in PL/SQL, working out why it was
+          written that way, and moving it into Java services without anyone downstream noticing
+          that anything changed. The rest is messaging between those services, and the React
+          screens that branch staff look at all day.
+        </p>
+        <p>
+          Outside work I write mobile apps, mostly to stay honest about how the other half of
+          the industry builds software. It is a useful corrective. Nobody at a bank ever asks
+          you to fit an entire product into a 40 megabyte binary that has to survive being
+          killed by the operating system.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="label">Experience</h2>
+
+        <article class="entry">
+          <p class="when">2024<span class="dash">to</span>now</p>
+          <div>
+            <h3>Yapı Kredi Teknoloji</h3>
+            <p class="role">Expert Software Engineer, previously Software Engineer</p>
+            <p>
+              I am part of the team pulling the treasury back end out of a monolith and into
+              Spring Boot services. Along the way I moved a large amount of batch work off the
+              database and onto scheduled jobs, put Kafka and RabbitMQ between services that had
+              been calling each other directly, and got Fortify and Prisma Cloud into the
+              pipeline so that security findings arrive before a release rather than after one.
+            </p>
+            <p class="stack">Java · Spring Boot · Kafka · RabbitMQ · Oracle · PL/SQL · React</p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <p class="when">2022<span class="dash">to</span>2023</p>
+          <div>
+            <h3>MKK, Central Securities Depository of Türkiye</h3>
+            <p class="role">Full Stack Developer</p>
+            <p>
+              A platform used by roughly ten thousand people, Java on the back and Next.js on
+              the front. I wrote most of the shared component library the rest of the team built
+              screens from, which was the first time I had to design an API that other
+              developers, rather than users, would have to live with. I also read a great many
+              pull requests.
+            </p>
+            <p class="stack">Java · Next.js · PrimeReact · REST</p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <p class="when">2021<span class="dash">to</span>2022</p>
+          <div>
+            <h3>Internships</h3>
+            <p class="role">Picus Security, BTK, Microsoft</p>
+            <p>
+              Breach and attack simulation at Picus, penetration testing at BTK, and a summer on
+              the customer side at Microsoft. Three fairly different views of the same industry.
+              The penetration testing one mostly taught me to be suspicious of my own code, which
+              turned out to be the useful part.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section>
+        <h2 class="label">Selected projects</h2>
+
+        <article class="entry project">
+          <p class="when">2026</p>
+          <div>
+            <h3><a href="https://play.google.com/store/apps/details?id=com.berke.focusling">Focusling</a></h3>
+            <p class="role">Android, published on Google Play</p>
+            <p>
+              A Pomodoro timer with a small creature living inside it. The creature grows when
+              you finish your sessions and takes it personally when you abandon them halfway.
+              Built on MVVM with Room for local history and a foreground service so that the
+              timer keeps honest time while the phone sits in a pocket, which is harder than it
+              sounds once the operating system starts making its own decisions about your process.
+            </p>
+            <p class="stack">Kotlin · MVVM · Room · Coroutines · Foreground service</p>
+          </div>
+        </article>
+
+        <article class="entry project">
+          <p class="when">2026</p>
+          <div>
+            <h3><a href="https://github.com/eminberkeay/finance-pulse">FinancePulse</a></h3>
+            <p class="role">Web, Spring Boot and Next.js</p>
+            <p>
+              A dashboard for cryptocurrency prices, written mostly so that I would have to deal
+              with a WebSocket stream and a Next.js front end at the same time rather than one at
+              a time. The interesting part was not the chart, it was deciding what to do when the
+              stream drops and the numbers on screen are quietly wrong.
+            </p>
+            <p class="stack">Spring Boot · Next.js · WebSocket · Recharts</p>
+          </div>
+        </article>
+
+        <article class="entry project">
+          <p class="when">2026</p>
+          <div>
+            <h3><a href="https://github.com/eminberkeay/financetracker">Finance Tracker</a></h3>
+            <p class="role">iOS, SwiftUI</p>
+            <p>
+              An app I wrote to keep track of my own spending, and to find out whether I liked
+              SwiftUI. It turns out that I do. Core Data underneath, Apple Charts on top, and no
+              server at all, which was the point.
+            </p>
+            <p class="stack">Swift · SwiftUI · Core Data · Charts</p>
+          </div>
+        </article>
+
+        <article class="entry project">
+          <p class="when">2023</p>
+          <div>
+            <h3><a href="https://github.com/eminberkeay/RoadVisor">RoadVisor</a></h3>
+            <p class="role">Final year project, Bilkent</p>
+            <p>
+              A navigation assistant that puts directions into the driver's line of sight. Four
+              people, one semester, and a great deal of arguing about scope, which I now
+              recognise as the most realistic part of the exercise.
+            </p>
+            <p class="stack">Computer vision · Navigation</p>
+          </div>
+        </article>
+      </section>
+
+      <section>
+        <h2 class="label">How I work</h2>
+        <p>
+          Java and Spring Boot for almost anything on the server. Oracle and PL/SQL, usually
+          while taking something out of it. Kafka or RabbitMQ when two services should stop
+          waiting on each other. TypeScript with React or Next.js on the front end, Kotlin and
+          Swift when the thing belongs on a phone.
+        </p>
+        <p>
+          I write the test first when a bug is hard to reproduce, I would rather delete code than
+          add a flag to it, and I have learned to be careful in the codebases where money moves,
+          because the failures there are not theoretical.
+        </p>
+        <p>
+          I studied computer engineering at Bilkent, finishing in 2023. I am looking for senior or
+          lead engineering work now, and I am always glad to talk to people building something
+          difficult, whether or not there is a job at the end of it. Email is the surest way to
+          reach me: <a href="mailto:ay.eminberke@gmail.com">ay.eminberke@gmail.com</a>.
+        </p>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+</body>
+</html>
